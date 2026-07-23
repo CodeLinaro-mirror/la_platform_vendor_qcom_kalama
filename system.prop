@@ -194,3 +194,6 @@ ro.lmk.kill_timeout_ms=15
 
 #Expose aux camera for below packages
 vendor.camera.aux.packagelist=org.codeaurora.snapcam
+
+#Default wifi country code
+ro.boot.wificountrycode=us
